@@ -1,1 +1,1 @@
-# exercise_2_Pick-n-Steal
+# PicknSteal
